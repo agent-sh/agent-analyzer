@@ -59,7 +59,7 @@ libloading = "0.9"
 # A missing lib is reported with install guidance, never a silent hang.
 fastembed = { version = "5", default-features = false, features = [
     "ort-load-dynamic",
-    "hf-hub-native-tls",
+    "hf-hub-rustls-tls",
     "image-models",
 ] }
 
